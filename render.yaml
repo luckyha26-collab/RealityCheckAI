@@ -1,0 +1,60 @@
+databases:
+  - name: reality-check-db
+    plan: free
+    databaseName: reality_check
+    user: reality_check_user
+
+services:
+  - type: web
+    name: reality-check-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DATABASE_URL
+        fromDatabase:
+          name: reality-check-db
+          property: connectionString
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: JWT_EXPIRE_MINUTES
+        value: "1440"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: HIVE_API_KEY
+        sync: false
+      - key: HIVE_ACCESS_KEY
+        sync: false
+      - key: MODULATE_API_KEY
+        sync: false
+      - key: VIRUSTOTAL_API_KEY
+        sync: false
+
+  - type: web
+    name: reality-check-web
+    runtime: static
+    rootDir: reality-check
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        sync: false
+      - key: VITE_GOOGLE_CLIENT_ID
+        sync: false

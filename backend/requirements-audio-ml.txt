@@ -1,0 +1,7 @@
+# Optional dependencies for local YAMNet music/speech audio weighting
+# (used by app/services/music_speech_classifier.py when running on instances
+# with >1 GB RAM; omit on Render Free tier 512 MB RAM).
+librosa>=0.10.2
+soundfile>=0.12.1
+tensorflow>=2.16.0
+tensorflow-hub>=0.16.1

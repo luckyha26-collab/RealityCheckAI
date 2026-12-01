@@ -1,0 +1,52 @@
+{
+  "common": {
+    "language": "Language",
+    "english": "English",
+    "hindi": "Hindi",
+    "marathi": "Marathi",
+    "loading": "Loading...",
+    "analyze": "Analyze",
+    "upload": "Upload",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "real": "Real",
+    "fake": "Fake",
+    "suspicious": "Suspicious",
+    "recommendation": "Recommendation",
+    "confidence": "Confidence",
+    "findings": "Findings"
+  },
+
+  "landingNavbar": {
+    "appName": "Reality Check",
+    "tagline": "AI Cybersecurity Platform",
+    "home": "Home",
+    "features": "Features",
+    "dashboard": "Dashboard",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "getStarted": "Get Started"
+  },
+
+  "hero": {
+    "badge": "AI Powered Cybersecurity Platform",
+    "title": "Detect Digital",
+    "titleHighlight": "Threats Instantly",
+    "description": "Reality Check is an AI-powered cybersecurity platform that detects fake news, phishing emails, malicious URLs, and deepfake content with enterprise-grade accuracy.",
+    "getStarted": "Get Started",
+    "watchDemo": "Watch Demo",
+
+    "features": {
+      "fakeNews": "Fake News Detection",
+      "urlScanner": "URL Scanner",
+      "emailPhishing": "Email Phishing",
+      "deepfakeDetection": "Deepfake Detection"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "common": {
+    "language": "भाषा",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी",
+    "loading": "लोड होत आहे...",
+    "analyze": "विश्लेषण करा",
+    "upload": "अपलोड करा",
+    "cancel": "रद्द करा",
+    "save": "जतन करा",
+    "delete": "हटवा",
+    "close": "बंद करा",
+    "back": "मागे",
+    "next": "पुढे",
+    "previous": "मागील",
+    "real": "खरे",
+    "fake": "बनावट",
+    "suspicious": "संशयास्पद",
+    "recommendation": "शिफारस",
+    "confidence": "विश्वास पातळी",
+    "findings": "निष्कर्ष"
+  },
+
+  "landingNavbar": {
+    "appName": "रिअॅलिटी चेक",
+    "tagline": "AI सायबर सुरक्षा प्लॅटफॉर्म",
+    "home": "मुख्यपृष्ठ",
+    "features": "वैशिष्ट्ये",
+    "dashboard": "डॅशबोर्ड",
+    "pricing": "किंमत",
+    "contact": "संपर्क",
+    "login": "लॉगिन",
+    "getStarted": "सुरू करा"
+  },
+
+  "hero": {
+    "badge": "AI आधारित सायबर सुरक्षा प्लॅटफॉर्म",
+    "title": "डिजिटल धोके",
+    "titleHighlight": "त्वरित ओळखा",
+    "description": "रिअॅलिटी चेक हे AI आधारित सायबर सुरक्षा प्लॅटफॉर्म आहे जे बनावट बातम्या, फिशिंग ईमेल, धोकादायक URL आणि डीपफेक सामग्री ओळखते.",
+    "getStarted": "सुरू करा",
+    "watchDemo": "डेमो पहा",
+
+    "features": {
+      "fakeNews": "बनावट बातम्या ओळख",
+      "urlScanner": "URL स्कॅनर",
+      "emailPhishing": "ईमेल फिशिंग",
+      "deepfakeDetection": "डीपफेक ओळख"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  /* =========================
+     REALITY CHECK PURPLE THEME
+     ========================= */
+
+  /* Main Backgrounds */
+  --bg-main: #080511;
+  --bg-sidebar: #0D0818;
+  --bg-card: #120C22;
+  --bg-card-light: #1A102E;
+
+  /* Purple Borders */
+  --border: #2D1B4E;
+  --border-light: #432565;
+
+  /* Text */
+  --text-primary: #F5F0FF;
+  --text-secondary: #C9B8E8;
+  --text-muted: #8E7AAE;
+
+  /* Primary Purple */
+  --primary: #8B5CF6;
+  --primary-light: #A78BFA;
+  --primary-dark: #6D28D9;
+
+  /* Purple Accent */
+  --accent: #8B5CF6;
+  --accent-light: #A78BFA;
+
+  /* Pink Accent */
+  --pink: #EC4899;
+  --pink-light: #F472B6;
+
+  /* Status Colors */
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #F43F5E;
+
+  /* Main Gradient */
+  --primary-gradient: linear-gradient(
+    135deg,
+    #6D28D9,
+    #8B5CF6,
+    #A855F7,
+    #EC4899
+  );
+
+  /* Purple Card Gradient */
+  --card-gradient: linear-gradient(
+    145deg,
+    #1A102E,
+    #0D0818
+  );
+}
+
+html {
+  min-height: 100%;
+}
+
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(139, 92, 246, 0.15),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(236, 72, 153, 0.08),
+      transparent 35%
+    ),
+    var(--bg-main);
+
+  color: var(--text-primary);
+}
+

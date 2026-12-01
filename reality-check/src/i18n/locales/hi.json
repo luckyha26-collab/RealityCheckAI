@@ -1,0 +1,52 @@
+{
+  "common": {
+    "language": "भाषा",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी",
+    "loading": "लोड हो रहा है...",
+    "analyze": "विश्लेषण करें",
+    "upload": "अपलोड करें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "close": "बंद करें",
+    "back": "वापस",
+    "next": "अगला",
+    "previous": "पिछला",
+    "real": "असली",
+    "fake": "नकली",
+    "suspicious": "संदिग्ध",
+    "recommendation": "सिफारिश",
+    "confidence": "विश्वास",
+    "findings": "निष्कर्ष"
+  },
+
+  "landingNavbar": {
+    "appName": "रियलिटी चेक",
+    "tagline": "AI साइबर सुरक्षा प्लेटफ़ॉर्म",
+    "home": "होम",
+    "features": "विशेषताएं",
+    "dashboard": "डैशबोर्ड",
+    "pricing": "मूल्य",
+    "contact": "संपर्क",
+    "login": "लॉगिन",
+    "getStarted": "शुरू करें"
+  },
+
+  "hero": {
+    "badge": "AI आधारित साइबर सुरक्षा प्लेटफ़ॉर्म",
+    "title": "डिजिटल खतरों को",
+    "titleHighlight": "तुरंत पहचानें",
+    "description": "रियलिटी चेक एक AI आधारित साइबर सुरक्षा प्लेटफ़ॉर्म है जो फेक न्यूज़, फ़िशिंग ईमेल, दुर्भावनापूर्ण URL और डीपफेक सामग्री का पता लगाता है।",
+    "getStarted": "शुरू करें",
+    "watchDemo": "डेमो देखें",
+
+    "features": {
+      "fakeNews": "फेक न्यूज़ पहचान",
+      "urlScanner": "URL स्कैनर",
+      "emailPhishing": "ईमेल फ़िशिंग",
+      "deepfakeDetection": "डीपफेक पहचान"
+    }
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "predictions": [
+    {
+      "id": "pred-0llch1ui",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The article claims that NASA confirmed an alien spacecraft landing in New Delhi and that scientists met extraterrestrial delegates. There is no factual basis, news coverage from credible outlets, or official statement from NASA supporting these claims.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text employs classic sensationalist hooks ('BREAKING NEWS') combined with extraordinary sci-fi tropes to generate viral attention, lacking verifiable details or credible source attributions.",
+      "createdAt": "2026-10-01T17:23:51.806875Z"
+    },
+    {
+      "id": "pred-zlyr92f3",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The claim of an alien landing in New Delhi and NASA meeting extraterrestrial delegates is entirely fabricated. There are no credible news reports, official NASA statements, or evidence supporting this extraordinary event.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 82,
+      "spamScore": 88,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text employs sensationalist framing ('BREAKING NEWS') and dramatic sci-fi tropes designed to provoke panic or awe, presenting extraordinary claims without referencing verifiable sources, official press releases, or journalistic standards.",
+      "createdAt": "2026-10-01T17:20:05.030404Z"
+    },
+    {
+      "id": "pred-u6ve6bsf",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The text makes extraordinary claims about extraterrestrial contact and anti-gravity technology confirmed by NASA. There is zero credible media coverage, official government statement, or scientific evidence supporting an alien landing in New Delhi.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text utilizes classic sensationalist urgency ('BREAKING NEWS'), sci-fi tropes, and authoritative framing ('NASA officials confirmed', 'martial guidelines') to create a false sense of official credibility and alarm.",
+      "createdAt": "2026-09-30T16:11:39.205738Z"
+    },
+    {
+      "id": "pred-jolasqpg",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The text claims an extraterrestrial landing and direct contact with alien delegates confirmed by NASA in New Delhi, which is an entirely fabricated story with no factual basis, evidence, or official corroboration.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "NASA officials",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 80,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The passage uses sensationalist urgency ('BREAKING NEWS') combined with extreme sci-fi claims and dramatic authority indicators ('martial guidelines') to elicit shock, typical of viral clickbait and fake news fabrications.",
+      "createdAt": "2026-09-29T17:09:50.549188Z"
+    },
+    {
+      "id": "pred-o095zmqw",
+      "originalText": "NHRC issues notice to Meta, Centre, Etah district in U.P. over alleged exploitation of minors in videos\nThe complaint raised concerns over the children\u2019s dignity, privacy, psychological well-being, informed parental consent and possible exploitation by adults facilitating the content; the NHRC sought action-taken reports within two weeks from the authorities concerned and directed the Senior Superintendent of Police in Etah to investigate the roles of those allegedly scripting, recording, uploading and circulating the videos",
+      "preprocessedText": "nhrc issues notice meta centre etah district u p over alleged exploitation minors videos complaint raised concerns over children s dignity privacy psychological well being informed parental consent possible exploitation by adults facilitating content nhrc sought action taken reports within two weeks from authorities concerned directed senior superintendent police etah investigate roles those allegedly scripting recording uploading circulating videos",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "nhrc",
+        "issues",
+        "notice",
+        "meta",
+        "centre"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-29T17:09:19.365218Z"
+    },
+    {
+      "id": "pred-5s1jva61",
+      "originalText": "NHRC issues notice to Meta, Centre, Etah district in U.P. over alleged exploitation of minors in videos\nThe complaint raised concerns over the children\u2019s dignity, privacy, psychological well-being, informed parental consent and possible exploitation by adults facilitating the content; the NHRC sought action-taken reports within two weeks from the authorities concerned and directed the Senior Superintendent of Police in Etah to investigate the roles of those allegedly scripting, recording, uploading and circulating the videos",
+      "preprocessedText": "nhrc issues notice meta centre etah district u p over alleged exploitation minors videos complaint raised concerns over children s dignity privacy psychological well being informed parental consent possible exploitation by adults facilitating content nhrc sought action taken reports within two weeks from authorities concerned directed senior superintendent police etah investigate roles those allegedly scripting recording uploading circulating videos",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "nhrc",
+        "issues",
+        "notice",
+        "meta",
+        "centre"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-29T17:08:03.028095Z"
+    },
+    {
+      "id": "pred-2tkvrau5",
+      "originalText": "\u2018Savukku\u2019 Shankar sentenced to three-year-imprisonment in defamation case - The Hindu You are logged in Loading... LOGOUT You don\u2019t have any Active Subscription. Subscribe now Subscribed with another email? Logout and Login with that one. Your active subscription(s) Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription Products you've access to Additional Subscription Benefits eBooks Webinars Newsletters Games Monthly Digest Account Settings Go to My Account Bookmarks Manage Subscriptions Need help with your subscription? customersupport@thehindu.co.in 1800 102 1878 Weather News September 29, 2026 e-Paper LOGIN Account eBooks Subscribe Search Live Now News SECTION News India World States Cities TOPICS Israel-US strikes on Iran Delimitation Ground Zero Spotlight NEWSLETTER The View From India Looking at World Affairs from the Indian perspective. SEE ALL NEWSLETTERS States Cities Entertainment SECTION Entertainment Art Dance Movies Music Reviews Theatre NEWSLETTER First Day First Show News and reviews from the world of cinema and streaming. SEE ALL NEWSLETTERS Opinion SECTION Opinion Editorial Cartoon Columns Comment Interview Lead Letters Open Page Corrections &amp; Clarifications Business SECTION Business Agri-Business Economy Industry Markets Budget Sport SECTION Sport Cricket Football Hockey Tennis Athletics Motorsport Races Other Sports TOPICS Between Wickets Technology SECTION Technology Gadgets Internet NEWSLETTER Today&#039;s Cache Your download of the top 5 technology stories of the day. SEE ALL NEWSLETTERS Science SECTION Science TOPICS ISRO Question Corner NEWSLETTER Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in! SEE ALL NEWSLETTERS Data SECTION Data TOPICS Data Point Podcast NEWSLETTER Data Point Decoding the headlines with facts, figures, and numbers SEE ALL NEWSLETTERS Education SECTION Education Careers Colleges Schools NEWSL",
+      "preprocessedText": "savukku shankar sentenced three year imprisonment defamation case hindu you logged loading logout you don t have any active subscription subscribe now subscribed another email logout login one your active subscription s account subscription benefits alongside premium stories editorials opinions more unlock these subscription products you ve access additional subscription benefits ebooks webinars newsletters games monthly digest account settings go my account bookmarks manage subscriptions need help your subscription customersupport thehindu co 1800 102 1878 weather news september 29 2026 e paper login account ebooks subscribe search live now news section news india world states cities topics israel us strikes iran delimitation ground zero spotlight newsletter view from india looking world affairs from indian perspective see all newsletters states cities entertainment section entertainment art dance movies music reviews theatre newsletter first day first show news reviews from world cinema streaming see all newsletters opinion section opinion editorial cartoon columns comment interview lead letters open page corrections amp clarifications business section business agri business economy industry markets budget sport section sport cricket football hockey tennis athletics motorsport races other sports topics between wickets technology section technology gadgets internet newsletter today 039 s cache your download top 5 technology stories day see all newsletters science section science topics isro question corner newsletter science all weekly newsletter from science writers takes jargon out science puts fun see all newsletters data section data topics data point podcast newsletter data point decoding headlines facts figures numbers see all newsletters education section education careers colleges schools newsl",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "savukku",
+        "shankar",
+        "sentenced",
+        "three",
+        "year"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-29T17:05:49.813291Z"
+    },
+    {
+      "id": "pred-1qsepw3j",
+      "originalText": "Burnham questions Brexit, says Britain should consider options for EU ties",
+      "preprocessedText": "burnham questions brexit says britain should consider options eu ties",
+      "label": "FAKE",
+      "confidence": 80.0,
+      "reason": "Analyzed content exhibits unverified assertions or clickbait patterns.",
+      "matchedKeywords": [
+        "burnham",
+        "questions",
+        "brexit",
+        "says",
+        "britain"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "Features subjective phrasing or lack of official attribution.",
+      "createdAt": "2026-09-29T17:04:16.130346Z"
+    },
+    {
+      "id": "pred-d26ontj1",
+      "originalText": "Burnham questions Brexit, says Britain should consider options for EU ties",
+      "preprocessedText": "burnham questions brexit says britain should consider options eu ties",
+      "label": "REAL",
+      "confidence": 95.0,
+      "reason": "The headline accurately reflects mainstream political news reporting on statements made by Andy Burnham, Mayor of Greater Manchester, regarding UK-EU post-Brexit relations. The language is objective and aligns with standard news agency conventions.",
+      "matchedKeywords": [
+        "Burnham",
+        "Brexit",
+        "Britain",
+        "EU ties",
+        "options"
+      ],
+      "emotionalScore": 15,
+      "spamScore": 5,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Uses formal, matter-of-fact journalistic headline grammar without sensationalism, hyperbole, or emotional manipulation.",
+      "createdAt": "2026-09-29T17:03:10.829807Z"
+    },
+    {
+      "id": "pred-9w2zbxaf",
+      "originalText": "Burnham questions Brexit, says Britain should consider options for EU ties",
+      "preprocessedText": "burnham questions brexit says britain should consider options eu ties",
+      "label": "FAKE",
+      "confidence": 80.0,
+      "reason": "Analyzed content exhibits unverified assertions or clickbait patterns.",
+      "matchedKeywords": [
+        "burnham",
+        "questions",
+        "brexit",
+        "says",
+        "britain"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "Features subjective phrasing or lack of official attribution.",
+      "createdAt": "2026-09-29T17:02:26.865962Z"
+    },
+    {
+      "id": "pred-mq66o29z",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The article describes an alien spacecraft landing in New Delhi and contact with extraterrestrial beings who provided advanced technology. This is a fabricated science-fiction story with no basis in reality or official confirmation from NASA or Indian authorities.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text employs sensationalist phrasing ('BREAKING NEWS') and dramatic, unverified sci-fi narrative tropes to create urgency and awe, typical of hoax articles and clickbait.",
+      "createdAt": "2026-09-03T07:26:57.433914Z"
+    },
+    {
+      "id": "pred-1uux1zn4",
+      "originalText": "The Federal Reserve on Wednesday raised its benchmark interest rate by 0.25 percentage points to a target range of 5.25% to 5.5%, marking the highest level in 22 years. Fed Chair Jerome Powell indicated that future rate decisions will depend entirely on incoming inflation, labor market stability, and consumer price index metrics.",
+      "preprocessedText": "federal reserve wednesday raised its benchmark interest rate by 0 25 percentage points target range 5 25 5 5 marking highest level 22 years fed chair jerome powell indicated future rate decisions will depend entirely incoming inflation labor market stability consumer price index metrics",
+      "label": "REAL",
+      "confidence": 98.0,
+      "reason": "The text accurately reflects the Federal Reserve's interest rate decision from July 2023, where rates were raised by 25 basis points to a 22-year high range of 5.25%\u20135.5%. The tone and quotes attributed to Fed Chair Jerome Powell match verified news reports from major financial outlets.",
+      "matchedKeywords": [
+        "Federal Reserve",
+        "benchmark interest rate",
+        "Jerome Powell",
+        "inflation",
+        "labor market",
+        "consumer price index"
+      ],
+      "emotionalScore": 5,
+      "spamScore": 2,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Objective, formal, and analytical tone typical of financial journalism. Uses precise terminology without sensationalism or clickbait elements.",
+      "createdAt": "2026-09-03T07:26:15.195099Z"
+    },
+    {
+      "id": "pred-20tzhsef",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The claim that NASA confirmed an alien landing in New Delhi and that scientists met extraterrestrial delegates is entirely fabricated. No such event has occurred, nor is there any official statement or evidence supporting it.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text relies on sensationalist framing ('BREAKING NEWS'), extreme science-fiction claims, and authoritative-sounding buzzwords ('martial guidelines') to create false urgency and viral appeal.",
+      "createdAt": "2026-09-03T07:25:39.263693Z"
+    },
+    {
+      "id": "pred-lcec3w0e",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "breaking",
+        "news",
+        "nasa",
+        "officials",
+        "confirmed"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-03T07:24:48.775061Z"
+    },
+    {
+      "id": "pred-5qq1lybl",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.8,
+      "reason": "The claims regarding NASA confirming alien visitors, extraterrestrial delegates sharing zero-gravity technology, and military cordons in New Delhi are entirely fabricated science-fiction tropes with no factual basis or news coverage.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "NASA officials confirmed"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "Uses classic clickbait framing ('BREAKING NEWS') combined with high-urgency, highly extraordinary sci-fi claims presented as established facts without any citations or official corroboration.",
+      "createdAt": "2026-09-03T07:24:44.314178Z"
+    },
+    {
+      "id": "pred-m651pzpu",
+      "originalText": "The Federal Reserve on Wednesday raised its benchmark interest rate by 0.25 percentage points to a target range of 5.25% to 5.5%, marking the highest level in 22 years. Fed Chair Jerome Powell indicated that future rate decisions will depend entirely on incoming inflation, labor market stability, and consumer price index metrics.",
+      "preprocessedText": "federal reserve wednesday raised its benchmark interest rate by 0 25 percentage points target range 5 25 5 5 marking highest level 22 years fed chair jerome powell indicated future rate decisions will depend entirely incoming inflation labor market stability consumer price index metrics",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "federal",
+        "reserve",
+        "wednesday",
+        "raised",
+        "benchmark"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-03T07:21:21.186202Z"
+    },
+    {
+      "id": "pred-q8d0pute",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "breaking",
+        "news",
+        "nasa",
+        "officials",
+        "confirmed"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-09-03T07:21:15.394714Z"
+    },
+    {
+      "id": "pred-4i0rphsd",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "There is no credible record, news report, or official NASA statement confirming an extraterrestrial landing, meetings with alien delegates, or a martial lockdown in New Delhi. This text is a completely fabricated science-fiction narrative.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 82,
+      "spamScore": 75,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The passage uses classic clickbait framing ('BREAKING NEWS'), urgent and alarming tone ('martial guidelines'), and fantastical sci-fi tropes presented as factual events without any verifiable sources or primary attributions.",
+      "createdAt": "2026-09-02T13:20:55.801620Z"
+    },
+    {
+      "id": "pred-wox0dt4r",
+      "originalText": "China Dam Collapse: &#x27;Accusation helps nothing&#x27;: China rejects Nepal&#x27;s &#x27;dam collapse&#x27; claim over floods - The Times of India Edition IN IN US GCC English English \u0939\u093f\u0928\u094d\u0926\u0940 \u092e\u0930\u093e\u0920\u0940 \u0c95\u0ca8\u0ccd\u0ca8\u0ca1 \u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u09ac\u09be\u0982\u09b2\u09be \u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02 \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41 \u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0 Weather Sign In TOI world China Times Evoke US Pakistan South Asia UK Europe Middle East US Streamers Rest of World Mad, Mad World Videos Today&#x27;s ePaper Live News World News China News &#x27;Accusation helps nothing&#x27;: China rejects Nepal&#x27;s &#x27;dam collapse&#x27; claim over floods Trending Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war 'Accusation helps nothing': China rejects Nepal's 'dam collapse' claim over floods Edited by: Abhishek Mishra / TIMESOFINDIA.COM / Updated: Aug 27, 2026, 11:39 IST Comments Share AA + Text Size Small Medium Large China rejects Nepal's 'dam collapse' claim China on Thursday rejected Nepal\u2019s claim that the collapse of a \u201cgeological disaster dam\u201d on the Chinese side triggered the massive devastation in Nepal. The Chinese embassy in Nepal called the claim \u201cfake news\u201d, including an allegation that China had failed to issue an early warning to the Nepali side, resulting in significant casualties. Watch 105 Indians Missing In Nepal Flash Floods; Tibet-Side Surge Leaves Eight Dead | Watch In a statement on Facebook, the Chinese embassy in Nepal said: \u201cAn earthquake or earthquake-like glacier collapse occurred on the Nepali side on the morning of August 26, triggering huge mudslides, which caused significant casualties and left people missing on both the Nepali and Chinese sides of the Gyirong-Rasuwagadhi border region.\u201d China ended its statement with: \u201cAccusation helps n",
+      "preprocessedText": "china dam collapse x27 accusation helps nothing x27 china rejects nepal x27 s x27 dam collapse x27 claim over floods times india edition us gcc english english \u0939 \u0928 \u0926 \u092e\u0930 \u0920 \u0c95\u0ca8 \u0ca8\u0ca1 \u0ba4\u0bae \u0bb4 \u09ac \u09b2 \u0d2e\u0d32\u0d2f \u0d33 \u0c24 \u0c32 \u0c17 \u0a97 \u0a9c\u0ab0 \u0aa4 weather sign toi world china times evoke us pakistan south asia uk europe middle east us streamers rest world mad mad world videos today x27 s epaper live news world news china news x27 accusation helps nothing x27 china rejects nepal x27 s x27 dam collapse x27 claim over floods trending nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war accusation helps nothing china rejects nepal s dam collapse claim over floods edited by abhishek mishra timesofindia com updated aug 27 2026 11 39 ist comments share aa text size small medium large china rejects nepal s dam collapse claim china thursday rejected nepal s claim collapse geological disaster dam chinese side triggered massive devastation nepal chinese embassy nepal called claim fake news including allegation china had failed issue early warning nepali side resulting significant casualties watch 105 indians missing nepal flash floods tibet side surge leaves eight dead watch statement facebook chinese embassy nepal said earthquake earthquake like glacier collapse occurred nepali side morning august 26 triggering huge mudslides which caused significant casualties left people missing both nepali chinese sides gyirong rasuwagadhi border region china ended its statement accusation helps n",
+      "label": "REAL",
+      "confidence": 90.0,
+      "reason": "The text is a scraped news report from 'The Times of India' covering an official statement by the Chinese Embassy in Nepal regarding transboundary flood allegations and glacial/landslide collapses near the Gyirong-Rasuwagadhi border. The neutral reporting tone, direct attribution to official statements, and presence of standard web portal metadata reflect genuine mainstream news coverage.",
+      "matchedKeywords": [
+        "dam collapse",
+        "China",
+        "Nepal",
+        "floods",
+        "Chinese embassy",
+        "Gyirong-Rasuwagadhi",
+        "Times of India"
+      ],
+      "emotionalScore": 25,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "The language is objective, formal, and third-person, characteristic of standard news reporting. It directly attributes claims to official sources (the Chinese Embassy) and presents diplomatic responses without using inflammatory or emotionally charged language.",
+      "createdAt": "2026-08-27T07:15:42.849351Z"
+    },
+    {
+      "id": "pred-ayexwnvk",
+      "originalText": "China Dam Collapse: &#x27;Accusation helps nothing&#x27;: China rejects Nepal&#x27;s &#x27;dam collapse&#x27; claim over floods - The Times of India Edition IN IN US GCC English English \u0939\u093f\u0928\u094d\u0926\u0940 \u092e\u0930\u093e\u0920\u0940 \u0c95\u0ca8\u0ccd\u0ca8\u0ca1 \u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u09ac\u09be\u0982\u09b2\u09be \u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02 \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41 \u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0 Weather Sign In TOI world China Times Evoke US Pakistan South Asia UK Europe Middle East US Streamers Rest of World Mad, Mad World Videos Today&#x27;s ePaper Live News World News China News &#x27;Accusation helps nothing&#x27;: China rejects Nepal&#x27;s &#x27;dam collapse&#x27; claim over floods Trending Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war Nepal Floods Reason ICE Arrests Dolly Parton Nepal Floods Mohammed bin Abdulrahman bin Jassim Al Thani Yayoi Kusama Iran war 'Accusation helps nothing': China rejects Nepal's 'dam collapse' claim over floods Edited by: Abhishek Mishra / TIMESOFINDIA.COM / Updated: Aug 27, 2026, 11:39 IST Comments Share AA + Text Size Small Medium Large China rejects Nepal's 'dam collapse' claim China on Thursday rejected Nepal\u2019s claim that the collapse of a \u201cgeological disaster dam\u201d on the Chinese side triggered the massive devastation in Nepal. The Chinese embassy in Nepal called the claim \u201cfake news\u201d, including an allegation that China had failed to issue an early warning to the Nepali side, resulting in significant casualties. Watch 105 Indians Missing In Nepal Flash Floods; Tibet-Side Surge Leaves Eight Dead | Watch In a statement on Facebook, the Chinese embassy in Nepal said: \u201cAn earthquake or earthquake-like glacier collapse occurred on the Nepali side on the morning of August 26, triggering huge mudslides, which caused significant casualties and left people missing on both the Nepali and Chinese sides of the Gyirong-Rasuwagadhi border region.\u201d China ended its statement with: \u201cAccusation helps n",
+      "preprocessedText": "china dam collapse x27 accusation helps nothing x27 china rejects nepal x27 s x27 dam collapse x27 claim over floods times india edition us gcc english english \u0939 \u0928 \u0926 \u092e\u0930 \u0920 \u0c95\u0ca8 \u0ca8\u0ca1 \u0ba4\u0bae \u0bb4 \u09ac \u09b2 \u0d2e\u0d32\u0d2f \u0d33 \u0c24 \u0c32 \u0c17 \u0a97 \u0a9c\u0ab0 \u0aa4 weather sign toi world china times evoke us pakistan south asia uk europe middle east us streamers rest world mad mad world videos today x27 s epaper live news world news china news x27 accusation helps nothing x27 china rejects nepal x27 s x27 dam collapse x27 claim over floods trending nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war nepal floods reason ice arrests dolly parton nepal floods mohammed bin abdulrahman bin jassim al thani yayoi kusama iran war accusation helps nothing china rejects nepal s dam collapse claim over floods edited by abhishek mishra timesofindia com updated aug 27 2026 11 39 ist comments share aa text size small medium large china rejects nepal s dam collapse claim china thursday rejected nepal s claim collapse geological disaster dam chinese side triggered massive devastation nepal chinese embassy nepal called claim fake news including allegation china had failed issue early warning nepali side resulting significant casualties watch 105 indians missing nepal flash floods tibet side surge leaves eight dead watch statement facebook chinese embassy nepal said earthquake earthquake like glacier collapse occurred nepali side morning august 26 triggering huge mudslides which caused significant casualties left people missing both nepali chinese sides gyirong rasuwagadhi border region china ended its statement accusation helps n",
+      "label": "REAL",
+      "confidence": 92.0,
+      "reason": "The text is a web-scraped news article snippet from The Times of India reporting on an official diplomatic response from the Chinese Embassy in Nepal concerning border area flash floods and allegations of a dam collapse. The core content follows established journalistic reporting standards.",
+      "matchedKeywords": [
+        "China",
+        "Nepal",
+        "dam collapse",
+        "floods",
+        "casualties",
+        "Times of India",
+        "embassy statement"
+      ],
+      "emotionalScore": 30,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "The main text demonstrates neutral, third-person journalistic language attributing claims directly to official statements (Chinese Embassy in Nepal). The text contains non-article artifacts (navigation bar items, edition selectors, and trending tags) resulting from standard web content extraction.",
+      "createdAt": "2026-08-27T07:04:32.782988Z"
+    },
+    {
+      "id": "pred-hbuajjr0",
+      "originalText": "Delhi-NCR Traffic Update: Noida To Get Double-Decker Flyover At Chhajarsi, 3 Lakh Commuters To Benefit Thu, Aug 27, 2026 | Updated 12:31 PM IST Search Videos my Feed LATEST NEWS INDIA WORLD ENTERTAINMENT LIFESTYLE BUSINESS EDUCATION CRICKET TECH AUTO SPIRITUAL MORE In Focus Toxic Review Kriti Sanon Rakhi Ad Row Delhi Swine Flu Cases Opinion Smart Guide Jagran Reviews C ric Daily Astr Daily Latest News India World Entertainment News Movie Reviews OTT Lifestyle Spiritual Business Tech Auto Sports Education Spiritual Weather Calculators Flash Brandverse Videos Cric Daily Astro Daily Flash Search Home India Delhi-NCR Traffic Update: Noida To Get Double-Decker Flyover At Chhajarsi, 3 Lakh Commuters To Benefit Delhi-NCR Traffic Update: A 1200-meter, six-lane double-decker flyover is planned at Chhajarsi in Delhi-NCR to alleviate traffic congestion for three lakh daily commuters. This Rs 2,000 crore project aims to boost regional connectivity and economic activity, with technical reviews completed and approvals in place. The flyover will boost the connectivity; IMAGE CREDIT: JAGRAN (AI-Generated) By Aditya Jha Thu, 27 Aug 2026 12:06 PM (IST) Source: JND Related Articles HighLights 1200-meter double-decker flyover planned at Chhajarsi. Project to benefit three lakh daily commuters. Aims to significantly reduce Delhi-NCR traffic congestion. Delhi-NCR Traffic Update: In a major update for the residents of Delhi-NCR, the authority is planning to build a 1200-meter-long, six-lane, double-decker flyover to reduce congestion at Chhajarsi, located near the Faridabad-Noida-Ghaziabad (FNG) expressway. As per the officials, the project is likely to benefit at least three lakh people on a daily basis by reducing the traffic congestion and cutting the travel time. Project To Boost Connectivity&nbsp; The reports suggest that the authority has already completed the technical review of this project. The flyover will be built between Chhijarsi Chowk and the Central Industrial Security Forc",
+      "preprocessedText": "delhi ncr traffic update noida get double decker flyover chhajarsi 3 lakh commuters benefit thu aug 27 2026 updated 12 31 pm ist search videos my feed latest news india world entertainment lifestyle business education cricket tech auto spiritual more focus toxic review kriti sanon rakhi ad row delhi swine flu cases opinion smart guide jagran reviews c ric daily astr daily latest news india world entertainment news movie reviews ott lifestyle spiritual business tech auto sports education spiritual weather calculators flash brandverse videos cric daily astro daily flash search home india delhi ncr traffic update noida get double decker flyover chhajarsi 3 lakh commuters benefit delhi ncr traffic update 1200 meter six lane double decker flyover planned chhajarsi delhi ncr alleviate traffic congestion three lakh daily commuters rs 2 000 crore project aims boost regional connectivity economic activity technical reviews completed approvals place flyover will boost connectivity image credit jagran ai generated by aditya jha thu 27 aug 2026 12 06 pm ist source jnd related articles highlights 1200 meter double decker flyover planned chhajarsi project benefit three lakh daily commuters aims significantly reduce delhi ncr traffic congestion delhi ncr traffic update major update residents delhi ncr authority planning build 1200 meter long six lane double decker flyover reduce congestion chhajarsi located near faridabad noida ghaziabad fng expressway as per officials project likely benefit least three lakh people daily basis by reducing traffic congestion cutting travel time project boost connectivity nbsp reports suggest authority has already completed technical review project flyover will be built between chhijarsi chowk central industrial security forc",
+      "label": "REAL",
+      "confidence": 90.0,
+      "reason": "The text is an authentic news article scraped from Jagran English (a major mainstream Indian news outlet). It reports on a regional infrastructure project in Noida (a double-decker flyover at Chhajarsi near the FNG expressway) using standard, objective journalistic language and verified website metadata.",
+      "matchedKeywords": [
+        "Delhi-NCR",
+        "Noida",
+        "double-decker flyover",
+        "Chhajarsi",
+        "FNG expressway",
+        "traffic update"
+      ],
+      "emotionalScore": 10,
+      "spamScore": 5,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Formal, objective, and informative tone typical of civic infrastructure news reporting. Employs precise geographical and project metrics without sensationalism or clickbait phrasing.",
+      "createdAt": "2026-08-27T07:01:23.757526Z"
+    },
+    {
+      "id": "pred-9kw89hu2",
+      "originalText": "Google News - Massive flash flood hits northern Nepal near Tibet border - Overview News Google News Advanced search Help Help Privacy Terms About Google Get the Android app Get the iOS app Send feedback Settings Settings Language &amp; region English (India) Sign in News Google News More headlines and perspectives Sort By relevance By date Share Massive flash flood hits northern Nepal near Tibet border Top News The Guardian Nepal flash flood live updates: more than 1,000 people missing after glacial collapse at Tibet border 58 minutes ago By Adam Fulton Save for later Share More The Guardian What caused the catastrophic flash flood in Nepal and Tibet \u2013 and how does a glacier collapse? 46 minutes ago By Donna Lu Save for later Share More The Times of India &#39;Accusation helps nothing&#39;: China rejects Nepal&#39;s &#39;dam collapse&#39; claim over floods 55 minutes ago By Abhishek Mishra Save for later Share More The Hindu Western disturbance linked to Nepal floods 2 hours ago By jacob koshy Save for later Share More NDTV &#39;Nearly 300 Indians Among Thousands Reported Missing&#39;: Nepal Foreign Minister Shishir Khanal On Floods 2 hours ago By Mohd Asim Save for later Share More Posts on X Rahul Gandhi RahulGandhi Deeply concerned by the devastating flash floods in Nepal, where hundreds of people, including Indian pilgrims have gone missing. My heartfelt condolences to the bereaved families of those who have lost their lives. My thoughts are with the families anxiously waiting for news of their loved ones. I urge the Government of India to make every possible effort, in close coordination with the Nepalese authorities, to locate the missing Indian citizens and ensure their safe return. I stand in solidarity with the people of Nepal and everyone affected by this tragic disaster. Posted on X 26/08/26 5:59 pm Narendra Modi narendramodi Spoke to Prime Minister Balendra Shah and conveyed condolences on the loss of lives due to the floods in Nepal. The people of India",
+      "preprocessedText": "google news massive flash flood hits northern nepal near tibet border overview news google news advanced search help help privacy terms about google get android app get ios app send feedback settings settings language amp region english india sign news google news more headlines perspectives sort by relevance by date share massive flash flood hits northern nepal near tibet border top news guardian nepal flash flood live updates more than 1 000 people missing after glacial collapse tibet border 58 minutes ago by adam fulton save later share more guardian what caused catastrophic flash flood nepal tibet how does glacier collapse 46 minutes ago by donna lu save later share more times india 39 accusation helps nothing 39 china rejects nepal 39 s 39 dam collapse 39 claim over floods 55 minutes ago by abhishek mishra save later share more hindu western disturbance linked nepal floods 2 hours ago by jacob koshy save later share more ndtv 39 nearly 300 indians among thousands reported missing 39 nepal foreign minister shishir khanal floods 2 hours ago by mohd asim save later share more posts x rahul gandhi rahulgandhi deeply concerned by devastating flash floods nepal where hundreds people including indian pilgrims have gone missing my heartfelt condolences bereaved families those who have lost their lives my thoughts families anxiously waiting news their loved ones i urge government india make every possible effort close coordination nepalese authorities locate missing indian citizens ensure their safe return i stand solidarity people nepal everyone affected by tragic disaster posted x 26 08 26 5 59 pm narendra modi narendramodi spoke prime minister balendra shah conveyed condolences loss lives due floods nepal people india",
+      "label": "FAKE",
+      "confidence": 95.0,
+      "reason": "The text contains fabricated information, including incorrect political titles (e.g., naming Balen Shah as Prime Minister of Nepal instead of Mayor of Kathmandu, and Shishir Khanal as Foreign Minister) and a future date timestamp (26/08/26).",
+      "matchedKeywords": [
+        "flash flood",
+        "Nepal",
+        "glacial collapse",
+        "missing",
+        "dam collapse",
+        "Tibet border"
+      ],
+      "emotionalScore": 65,
+      "spamScore": 20,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text formats itself as a Google News aggregation feed, but blends real news outlet names with hallucinated details, false political designations, and impossible timestamps.",
+      "createdAt": "2026-08-27T06:41:42.929397Z"
+    },
+    {
+      "id": "pred-yasy6kqt",
+      "originalText": "Google News - Massive flash flood hits northern Nepal near Tibet border - Overview News Google News Advanced search Help Help Privacy Terms About Google Get the Android app Get the iOS app Send feedback Settings Settings Language &amp; region English (India) Sign in News Google News More headlines and perspectives Sort By relevance By date Share Massive flash flood hits northern Nepal near Tibet border Top News The Guardian Nepal flash flood live updates: more than 1,000 people missing after glacial collapse at Tibet border 58 minutes ago By Adam Fulton Save for later Share More The Guardian What caused the catastrophic flash flood in Nepal and Tibet \u2013 and how does a glacier collapse? 46 minutes ago By Donna Lu Save for later Share More The Times of India &#39;Accusation helps nothing&#39;: China rejects Nepal&#39;s &#39;dam collapse&#39; claim over floods 55 minutes ago By Abhishek Mishra Save for later Share More The Hindu Western disturbance linked to Nepal floods 2 hours ago By jacob koshy Save for later Share More NDTV &#39;Nearly 300 Indians Among Thousands Reported Missing&#39;: Nepal Foreign Minister Shishir Khanal On Floods 2 hours ago By Mohd Asim Save for later Share More Posts on X Rahul Gandhi RahulGandhi Deeply concerned by the devastating flash floods in Nepal, where hundreds of people, including Indian pilgrims have gone missing. My heartfelt condolences to the bereaved families of those who have lost their lives. My thoughts are with the families anxiously waiting for news of their loved ones. I urge the Government of India to make every possible effort, in close coordination with the Nepalese authorities, to locate the missing Indian citizens and ensure their safe return. I stand in solidarity with the people of Nepal and everyone affected by this tragic disaster. Posted on X 26/08/26 5:59 pm Narendra Modi narendramodi Spoke to Prime Minister Balendra Shah and conveyed condolences on the loss of lives due to the floods in Nepal. The people of India",
+      "preprocessedText": "google news massive flash flood hits northern nepal near tibet border overview news google news advanced search help help privacy terms about google get android app get ios app send feedback settings settings language amp region english india sign news google news more headlines perspectives sort by relevance by date share massive flash flood hits northern nepal near tibet border top news guardian nepal flash flood live updates more than 1 000 people missing after glacial collapse tibet border 58 minutes ago by adam fulton save later share more guardian what caused catastrophic flash flood nepal tibet how does glacier collapse 46 minutes ago by donna lu save later share more times india 39 accusation helps nothing 39 china rejects nepal 39 s 39 dam collapse 39 claim over floods 55 minutes ago by abhishek mishra save later share more hindu western disturbance linked nepal floods 2 hours ago by jacob koshy save later share more ndtv 39 nearly 300 indians among thousands reported missing 39 nepal foreign minister shishir khanal floods 2 hours ago by mohd asim save later share more posts x rahul gandhi rahulgandhi deeply concerned by devastating flash floods nepal where hundreds people including indian pilgrims have gone missing my heartfelt condolences bereaved families those who have lost their lives my thoughts families anxiously waiting news their loved ones i urge government india make every possible effort close coordination nepalese authorities locate missing indian citizens ensure their safe return i stand solidarity people nepal everyone affected by tragic disaster posted x 26 08 26 5 59 pm narendra modi narendramodi spoke prime minister balendra shah conveyed condolences loss lives due floods nepal people india",
+      "label": "FAKE",
+      "confidence": 98.0,
+      "reason": "The text contains multiple major factual fabrications and errors. It incorrectly identifies Balendra Shah as the Prime Minister of Nepal (he is the Mayor of Kathmandu), misidentifies Shishir Khanal as Nepal's Foreign Minister, includes a future date timestamp ('26/08/26'), and fabricates non-existent statements and disaster statistics attributed to legitimate media outlets and public figures.",
+      "matchedKeywords": [
+        "flash flood",
+        "glacial collapse",
+        "Nepal",
+        "Tibet border",
+        "Balendra Shah",
+        "missing",
+        "Narendra Modi",
+        "Rahul Gandhi"
+      ],
+      "emotionalScore": 65,
+      "spamScore": 20,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text uses a realistic Google News aggregator format and names real journalists to build credibility. However, it incorporates hallucinated political titles, synthetic tweets, and impossible dates, characteristic of AI-generated or fabricated news text.",
+      "createdAt": "2026-08-27T06:39:52.088860Z"
+    },
+    {
+      "id": "pred-udh79ydb",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.8,
+      "reason": "The claim that NASA confirmed an alien landing and met with extraterrestrial delegates in New Delhi is entirely fabricated. There are no credible scientific, news, or governmental reports supporting any part of this statement.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "NASA officials"
+      ],
+      "emotionalScore": 82,
+      "spamScore": 75,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text employs classic sensationalist 'clickbait' tropes, starting with 'BREAKING NEWS' in all caps and making extraordinary, unverified claims designed to incite awe and alarm without providing verifiable sources or official links.",
+      "createdAt": "2026-08-27T06:24:43.570754Z"
+    },
+    {
+      "id": "pred-bionqh1f",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The article claims that NASA confirmed extraterrestrial contact and alien technology sharing in New Delhi, which is an extraordinary, fabricated claim with no basis in reality or factual news reporting.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 82,
+      "spamScore": 70,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "Uses sensationalized language ('BREAKING NEWS') and dramatic science-fiction tropes presented as factual news without any credible attribution, verifiability, or quotes from official representatives.",
+      "createdAt": "2026-08-27T06:23:22.598698Z"
+    },
+    {
+      "id": "pred-8xg9vwho",
+      "originalText": "is dipesh married",
+      "preprocessedText": "dipesh married",
+      "label": "FAKE",
+      "confidence": 95.0,
+      "reason": "The input text is a short question or search query rather than a news article. It lacks context, sources, and factual assertions suitable for news verification.",
+      "matchedKeywords": [
+        "dipesh",
+        "married"
+      ],
+      "emotionalScore": 5,
+      "spamScore": 20,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The text consists of an uncapitalized, three-word interrogative sentence typical of a search engine query rather than a structured news report.",
+      "createdAt": "2026-08-27T05:37:27.728797Z"
+    },
+    {
+      "id": "pred-539pc5di",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The story makes extraordinary claims about extraterrestrial contact and alien technology transfer in New Delhi. No official NASA press release or credible news outlet has reported such an event, which would be historic global news if true.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine"
+      ],
+      "emotionalScore": 75,
+      "spamScore": 70,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "Uses urgent, sensationalist framing ('BREAKING NEWS') along with classic science-fiction tropes presented as factual news without citing credible sources or official documentation.",
+      "createdAt": "2026-08-27T05:36:31.172555Z"
+    },
+    {
+      "id": "pred-81t6pgnq",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "FAKE",
+      "confidence": 99.0,
+      "reason": "The text claims that NASA confirmed extraterrestrial beings landed in New Delhi and shared alien technology. There are no credible reports, official statements, or scientific evidence backing any part of this absurd claim.",
+      "matchedKeywords": [
+        "BREAKING NEWS",
+        "unidentified flying object",
+        "extraterrestrial delegates",
+        "zero-gravity engine",
+        "martial guidelines"
+      ],
+      "emotionalScore": 80,
+      "spamScore": 85,
+      "sourceReliability": "LOW",
+      "languageAnalysis": "The passage uses classic clickbait techniques, opening with all-caps 'BREAKING NEWS' followed by extraordinary, unverified claims designed to provoke awe, confusion, and sensation.",
+      "createdAt": "2026-08-27T03:01:06.493497Z"
+    },
+    {
+      "id": "pred-80xj068e",
+      "originalText": "India, China agree to promptly avert any missteps on border | India News Thu, Aug 27, 2026 New Delhi 0 o C E-Paper Subscribe Subscribe Enjoy unlimited access Subscribe Now! Get features like Ad lite A Minimal Ad Experience HT Premium Articles Expertly crafted articles Quickreads Segment News brief in summary format HT E-paper Access digital news experience Subscribe Now Edit Profile Subscribe Now Saved Articles Following My Reads Sign out Get App Home HTLS 2025 Astrology India News Lifestyle Entertainment Elections Trending HT Cricket Videos Education Photos Sports Cities Daily Digest Quickreads Opinion Analysis For You Following Science HT Government HT Games Product Hub Podcasts Bangla News Telugu News Weather HT Premium Technology Cricket Live Cricket Score Cricket Players ICC Rankings Cricket Schedule World News US News Cities Delhi Mumbai Bengaluru Gurugram Noida Hyderabad Chennai Kolkata Bhopal Chandigarh Dehradun Indore Jaipur Lucknow Patna Pune Ranchi Other Cities HT Business Income Tax Calculator Petrol Prices Diesel Prices Gold Rate Silver Rate Smart Money Lifestyle Fitness Fashion Health Relationships Art and Culture Travel Recipes Festivals Food Pet Brunch Entertainment Bollywood TV Web Series Music Hollywood Telugu Cinema Tamil Cinema Anime Education News Engineering Exams Board Exams Study Abroad JEE Exam Results Admission News Employment News Competitive Exams BBA Colleges Engineering Colleges Medical Colleges BCA Colleges BBA Exams BCA Exams Medical Exams Astrology Horoscope Horoscope 2026 Love Horoscope Tarot Chinese Panchang Festival Calendar Compatibility Calculator Career Horoscope Manifestation Transits HT Premium E-Paper The Economist Articles The Wall Street Journal HT Insider HT Insight Assembly Elections: Latest News West Bengal Tamil Nadu Assam Kerala Puducherry Election Schedule Bihar Delhi Maharashtra Haryana J&amp;K Videos india news infocus HT Insight Explainer Video On The Record HT Weekend Aur Batao Vikram Chandra Daily Wrap Photos En",
+      "preprocessedText": "india china agree promptly avert any missteps border india news thu aug 27 2026 new delhi 0 o c e paper subscribe subscribe enjoy unlimited access subscribe now get features like ad lite minimal ad experience ht premium articles expertly crafted articles quickreads segment news brief summary format ht e paper access digital news experience subscribe now edit profile subscribe now saved articles following my reads sign out get app home htls 2025 astrology india news lifestyle entertainment elections trending ht cricket videos education photos sports cities daily digest quickreads opinion analysis you following science ht government ht games product hub podcasts bangla news telugu news weather ht premium technology cricket live cricket score cricket players icc rankings cricket schedule world news us news cities delhi mumbai bengaluru gurugram noida hyderabad chennai kolkata bhopal chandigarh dehradun indore jaipur lucknow patna pune ranchi other cities ht business income tax calculator petrol prices diesel prices gold rate silver rate smart money lifestyle fitness fashion health relationships art culture travel recipes festivals food pet brunch entertainment bollywood tv web series music hollywood telugu cinema tamil cinema anime education news engineering exams board exams study abroad jee exam results admission news employment news competitive exams bba colleges engineering colleges medical colleges bca colleges bba exams bca exams medical exams astrology horoscope horoscope 2026 love horoscope tarot chinese panchang festival calendar compatibility calculator career horoscope manifestation transits ht premium e paper economist articles wall street journal ht insider ht insight assembly elections latest news west bengal tamil nadu assam kerala puducherry election schedule bihar delhi maharashtra haryana j amp k videos india news infocus ht insight explainer video record ht weekend aur batao vikram chandra daily wrap photos en",
+      "label": "REAL",
+      "confidence": 92.0,
+      "reason": "The headline corresponds to actual diplomatic reports between India and China regarding border negotiations and disengagement talks (WMCC meeting) covered by major news organizations, including Hindustan Times. The text body mainly consists of raw webpage navigation menus from the Hindustan Times website.",
+      "matchedKeywords": [
+        "India",
+        "China",
+        "border",
+        "missteps",
+        "Hindustan Times",
+        "New Delhi"
+      ],
+      "emotionalScore": 12,
+      "spamScore": 35,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "The headline uses standard, objective diplomatic reporting terminology ('agree to promptly avert any missteps'). The surrounding text consists of standard web page header elements, menu items, and section labels from a mainstream news portal.",
+      "createdAt": "2026-08-27T03:00:53.884904Z"
+    },
+    {
+      "id": "pred-19p6mn7b",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "breaking",
+        "news",
+        "nasa",
+        "officials",
+        "confirmed"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-08-27T02:58:59.347660Z"
+    },
+    {
+      "id": "pred-m51f0x2x",
+      "originalText": "The Federal Reserve on Wednesday raised its benchmark interest rate by 0.25 percentage points to a target range of 5.25% to 5.5%, marking the highest level in 22 years. Fed Chair Jerome Powell indicated that future rate decisions will depend entirely on incoming inflation, labor market stability, and consumer price index metrics.",
+      "preprocessedText": "federal reserve wednesday raised its benchmark interest rate by 0 25 percentage points target range 5 25 5 5 marking highest level 22 years fed chair jerome powell indicated future rate decisions will depend entirely incoming inflation labor market stability consumer price index metrics",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "federal",
+        "reserve",
+        "wednesday",
+        "raised",
+        "benchmark"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-08-27T02:58:48.966273Z"
+    },
+    {
+      "id": "pred-ti05lmp7",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "breaking",
+        "news",
+        "nasa",
+        "officials",
+        "confirmed"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-08-27T02:58:26.033199Z"
+    },
+    {
+      "id": "pred-blaejjnj",
+      "originalText": "BREAKING NEWS: NASA officials confirmed yesterday that an unidentified flying object landed in the outer suburbs of New Delhi, India. Scientists report meeting three extraterrestrial delegates who shared advanced zero-gravity engine designs. Local authorities have cordoned off the 5-mile zone under martial guidelines.",
+      "preprocessedText": "breaking news nasa officials confirmed yesterday unidentified flying object landed outer suburbs new delhi india scientists report meeting three extraterrestrial delegates who shared advanced zero gravity engine designs local authorities have cordoned off 5 mile zone under martial guidelines",
+      "label": "REAL",
+      "confidence": 80.0,
+      "reason": "Article maintains objective reporting vocabulary and verified attribution markers.",
+      "matchedKeywords": [
+        "breaking",
+        "news",
+        "nasa",
+        "officials",
+        "confirmed"
+      ],
+      "emotionalScore": 20,
+      "spamScore": 15,
+      "sourceReliability": "HIGH",
+      "languageAnalysis": "Exhibits balanced sentence structure and authoritative attribution.",
+      "createdAt": "2026-08-27T02:57:50.181355Z"
+    }
+  ]
+}
